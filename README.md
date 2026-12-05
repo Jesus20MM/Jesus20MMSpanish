@@ -219,7 +219,7 @@ Mis certificaciones las puedes encontrar en: (https://github.com/Jesus20MM/Certi
 <!-- h2 without bottom border -->
 <div id="user-content-toc">
   <ul align="center">
-    <summary><h2 style="display: inline-block">Connect With Me🤝</h2></summary>
+    <summary><h2 style="display: inline-block">Connect With Me 🤝</h2></summary>
   </ul>
 </div>
 
@@ -229,7 +229,13 @@ Mis certificaciones las puedes encontrar en: (https://github.com/Jesus20MM/Certi
   <img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" />
 </a>
  <!-- Outlook (Microsoft Email) -->
-<!-- Outlook (Microsoft Email) con tooltip -->
+<!-- Outlook (Microsoft Email) with tooltip -->
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jesusmun150@gmail.com" target="_blank" style="margin-left: 20px;" title="jesusmun150@gmail.com">
   <img align="center" src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="gmail" height="50" width="50" />
 </a>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/5576340971" target="_blank" style="margin-left: 20px;">
+    <img align="center" src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="whatsapp" height="50" width="50" />
+  </a>
+</p>
